@@ -18,7 +18,10 @@
 - **Tsinghua University** — M.Eng. in Electronic Information *(Incoming Graduate Student)*
 - **Wuhan University** — B.Eng. in Electronic Information Engineering
 
+
 🤖 **Research & Industry Experience**
+
+- **Peking University (PKU)** — Research Intern, Open Laboratory of Intelligent Robotics
 - **Shenzhen Institute of Artificial Intelligence and Robotics for Society (AIRS)** — Research Assistant
 - **X-Era AI (拓元智慧)** — Algorithm Intern, PhyAgentOS Team
 
