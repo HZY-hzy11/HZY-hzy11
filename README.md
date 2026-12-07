@@ -1,4 +1,4 @@
-# 👋 Hi, I'm HZY | Embodied AI & Robotics Researcher
+# 👋 Hi, I'm Hong Zhiyuan | Embodied AI & Robotics Researcher
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Embodied+AI+%7C+Robotics+%7C+VLA+%7C+AI+Agents;Building+Intelligent+Robots+for+the+Real+World;From+Perception+to+Action+%F0%9F%A4%96" />
@@ -15,7 +15,7 @@
 ## 🚀 About Me
 
 🎓 **Education**
-- **Tsinghua University** — M.Eng. in Electronic Information *(Incoming Graduate Student / 研0)*
+- **Tsinghua University** — M.Eng. in Electronic Information *(Incoming Graduate Student)*
 - **Wuhan University** — B.Eng. in Electronic Information Engineering
 
 🤖 **Research & Industry Experience**
