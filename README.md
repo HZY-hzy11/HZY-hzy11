@@ -101,18 +101,7 @@
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=HZY-hzy11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HZY-hzy11&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HZY-hzy11&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ## 🐍 Contribution Snake
 
